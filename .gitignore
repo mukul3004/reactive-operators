@@ -1,0 +1,9 @@
+# Maven target folder
+target/
+# IDE and OS files
+*.iml
+*.class
+*.log
+.idea/
+.vscode/
+.DS_Store
